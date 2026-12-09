@@ -1,0 +1,39 @@
+{
+  "model_bytes": 2019377376,
+  "memory_cap_mib": 640,
+  "swap_cap_mib": 0,
+  "cpu_count": 2,
+  "disk_read_cap_bytes_per_s": 200000000,
+  "results": [
+    {
+      "layout": "plain",
+      "trial": 1,
+      "preparation_s": 0.0,
+      "server_to_request_s": 21.207,
+      "request_to_first_text_s": 10.677,
+      "launch_to_first_text_s": 31.884,
+      "generated_tokens": 4,
+      "generated_text_sha256": "1969aac290354fe40f8505e57399695e10b3ffbe7df5bbcbf330baff5b74e5b4",
+      "decode_tokens_per_s": 0.09,
+      "server_peak_rss_mib": 632.6,
+      "mount_peak_rss_mib": null,
+      "cgroup_disk_read_bytes": 12856848384,
+      "cgroup_peak_bytes": 671096832
+    },
+    {
+      "layout": "indexed",
+      "trial": 1,
+      "preparation_s": 0.076,
+      "server_to_request_s": 24.76,
+      "request_to_first_text_s": 15.439,
+      "launch_to_first_text_s": 40.275,
+      "generated_tokens": 4,
+      "generated_text_sha256": "1969aac290354fe40f8505e57399695e10b3ffbe7df5bbcbf330baff5b74e5b4",
+      "decode_tokens_per_s": 0.07,
+      "server_peak_rss_mib": 581.6,
+      "mount_peak_rss_mib": 61.9,
+      "cgroup_disk_read_bytes": 17181728768,
+      "cgroup_peak_bytes": 671092736
+    }
+  ]
+}
